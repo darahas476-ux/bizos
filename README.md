@@ -1,16 +1,12 @@
-Here's the full `README.md` again, ready to paste in place of your existing file.
-
-```markdown
-<div align="center">
+ <div align="center">
 
 # BizOS
 
 **A business-centric operating system for Indian MSMEs.**
+
 One connected view of your business, with people in control of every important decision.
 
-[Live Demo](https://darahas476-ux.github.io/bizos/) · 
-
-<!-- Add a screenshot: <img src="assets/screenshots/bizos-home.png" alt="BizOS preview" width="900"> -->
+[Live Demo](https://darahas476-ux.github.io/bizos/)
 
 </div>
 
@@ -20,39 +16,51 @@ One connected view of your business, with people in control of every important d
 
 BizOS is a hackathon project that explores a shared layer connecting customers, invoices, tasks, documents, and business activity through a **Business Graph**, with AI agents envisioned on top to coordinate routine work.
 
-> **Status:** This is a concept prototype. The public website presents the vision and design direction. WhatsApp, voice, accounting, GST/DPDP monitoring, and autonomous AI agents are **roadmap items**, not implemented features.
+> **Project Status:** This is a concept prototype. The public website presents the vision and design direction. WhatsApp, voice, accounting, GST/DPDP monitoring, and autonomous AI agents are roadmap items, not implemented features.
 
 ## Problem
 
-Small businesses run on disconnected tools: conversations in WhatsApp, accounts in accounting software, tracking in spreadsheets, and follow-ups in someone's memory. The owner ends up being the integration layer, which doesn't scale.
+Small businesses run on disconnected tools: conversations in WhatsApp, accounts in accounting software, tracking in spreadsheets, and follow-ups in someone's memory.
+
+The business owner ends up being the integration layer, which doesn't scale.
 
 ## Concept
 
 BizOS links every conversation, payment, and commitment back to the relevant business record, then uses that shared context to:
 
-- **Answer questions**: "How much did we sell this month?" "Who needs a follow-up?"
-- **Capture information**: turn invoices and conversations into structured records.
-- **Prioritize the day**: surface overdue items, deadlines, and pending work.
-- **Coordinate routine work**: propose reminders, finance checks, and tasks.
-- **Keep humans in control**: require approval for sensitive actions.
+- **Answer questions:** "How much did we sell this month?" or "Who needs a follow-up?"
+- **Capture information:** Turn invoices and conversations into structured records.
+- **Prioritize the day:** Surface overdue items, deadlines, and pending work.
+- **Coordinate routine work:** Propose reminders, finance checks, and tasks.
+- **Keep humans in control:** Require approval for sensitive actions.
 
-## Architecture (planned)
+## Architecture (Planned)
 
-```
+```text
 Interfaces (Web · WhatsApp · Voice)
-              ↓
-   Business Graph (customers, vendors, invoices, tasks, documents)
-              ↓
-   Business Memory (history and searchable context)
-              ↓
-   AI Agents (finance, collections, compliance, communication)
-              ↓
-   Human Approval Gates
-              ↓
-   Outcomes and Feedback
+                 |
+                 v
+       Business Graph
+ (Customers, Vendors, Invoices,
+      Tasks, Documents)
+                 |
+                 v
+        Business Memory
+    (History and Searchable Context)
+                 |
+                 v
+            AI Agents
+ (Finance, Collections, Compliance,
+         Communication)
+                 |
+                 v
+       Human Approval Gates
+                 |
+                 v
+       Outcomes and Feedback
 ```
 
-This diagram shows the intended design, not the services currently deployed.
+*This diagram represents the intended architecture, not the services currently deployed.*
 
 ## Tech Stack
 
@@ -66,14 +74,28 @@ This diagram shows the intended design, not the services currently deployed.
 
 ## Getting Started
 
+Clone the repository:
+
 ```bash
 git clone https://github.com/darahas476-ux/bizos.git
 cd bizos
+```
+
+Install dependencies:
+
+```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-> Replace the commands above with the exact scripts from `package.json`. Backend components (Rust/Python) may have separate setup steps. Never commit API keys or secrets.
+> Ensure the commands match the scripts available in `package.json`. Backend components written in Rust or Python may require separate setup steps.
+
+**Security:** Never commit API keys, credentials, or other sensitive information to the repository.
 
 ## Roadmap
 
@@ -90,24 +112,26 @@ Built collaboratively during a hackathon. Contributions overlapped across the te
 
 | Name | Role | Contribution |
 |---|---|---|
-| **Darahas Thandra** | Full-stack developer | Led website implementation across frontend and backend using React, TypeScript, Three.js, Rust, and Python |
-| **T. Vishwagnaya** | Project orchestration and development | Coordinated the team and played a key role in building the project and moving the work forward |
-| **Ashraf** | Media and marketing | Created the product demo video and supported media and marketing presentation |
-| **[Abhijit](https://github.com/KAbhijith008-byte)** | UI/UX and presentation | Contributed to frontend UI, X (Twitter) design and content, and the project presentation |
+| **Darahas Thandra** | Full-stack Developer | Led website implementation across frontend and backend using React, TypeScript, Three.js, Rust, and Python. |
+| **T. Vishwagnaya** | Project Orchestration and Development | Coordinated the team and played a key role in building the project and moving the work forward. |
+| **Ashraf** | Media and Marketing | Created the product demo video and supported media and marketing presentation. |
+| **[Abhijit](https://github.com/KAbhijith008-byte)** | UI/UX and Presentation | Contributed to frontend UI, X (Twitter) design and content, and the project presentation. |
 
 ## License
 
-This project is proprietary. All rights reserved.
+This project is **proprietary software. All rights reserved.**
 
-Unauthorized copying, modification, distribution, or use of this software,
-via any medium, is strictly prohibited. See the [LICENSE](LICENSE) file
-for full terms.
+Unauthorized copying, modification, distribution, or use of this software, via any medium, is strictly prohibited.
 
-For licensing inquiries, contact [your email].
+See the [LICENSE](LICENSE) file for the full terms and conditions.
+
+For licensing inquiries, contact the project owner.
 
 ## Feedback
 
-Feedback on the concept, UX, architecture, or implementation is welcome. Open an issue or start a discussion.
+Feedback on the concept, UX, architecture, or implementation is welcome.
+
+Open an issue or start a discussion in this repository.
 
 ---
 
@@ -115,7 +139,6 @@ Feedback on the concept, UX, architecture, or implementation is welcome. Open an
 
 *Built collaboratively during a hackathon.*
 
-</div>
-```
+**BizOS — Bringing business operations together.**
 
-Two placeholders still need your attention before committing: `[your email]` in the License section (replace with a real address or delete that line), and the copyright line inside `LICENSE` (keep all four names only if all four contributors have consented in writing).
+</div>
