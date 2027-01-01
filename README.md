@@ -1,3 +1,6 @@
+Here's the full `README.md` again, ready to paste in place of your existing file.
+
+```markdown
 <div align="center">
 
 # BizOS
@@ -94,7 +97,13 @@ Built collaboratively during a hackathon. Contributions overlapped across the te
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is proprietary. All rights reserved.
+
+Unauthorized copying, modification, distribution, or use of this software,
+via any medium, is strictly prohibited. See the [LICENSE](LICENSE) file
+for full terms.
+
+For licensing inquiries, contact [your email].
 
 ## Feedback
 
@@ -107,3 +116,6 @@ Feedback on the concept, UX, architecture, or implementation is welcome. Open an
 *Built collaboratively during a hackathon.*
 
 </div>
+```
+
+Two placeholders still need your attention before committing: `[your email]` in the License section (replace with a real address or delete that line), and the copyright line inside `LICENSE` (keep all four names only if all four contributors have consented in writing).
