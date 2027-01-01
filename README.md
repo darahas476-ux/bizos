@@ -1,89 +1,228 @@
-<div align="center">
-
 # BizOS
 
-### A Business-Centric Operating System for Indian MSMEs.
+### A Business-Centric Operating System for Indian MSMEs
 
-One connected view of your business, with people in control of every important decision.
+**BizOS is a concept prototype exploring how businesses can operate through a unified, intelligent system rather than disconnected tools, applications, and workflows.**
 
-[Live Demo](https://darahas476-ux.github.io/bizos/)
+It aims to bring business operations, information, workflows, and AI-assisted decision-making into one connected environment.
 
-</div>
+<p align="center">
+  <strong>One Business. One Connected System.</strong>
+</p>
 
 ---
 
 ## Overview
 
-BizOS is a hackathon project exploring a unified operating system for Indian Micro, Small, and Medium Enterprises (MSMEs).
+Small and medium-sized businesses often operate across disconnected platforms for communication, accounting, customer management, inventory, operations, and decision-making.
 
-It introduces a shared business layer connecting customers, vendors, invoices, tasks, documents, and business activities through a **Business Graph**.
+This fragmentation creates information silos, repetitive work, limited visibility, and operational inefficiencies.
 
-The long-term vision is to bring business information and workflows together, with AI agents helping coordinate routine operations while keeping humans in control of important decisions.
+BizOS explores a different approach: a business-centric operating system built around the business itself.
 
-> **Project Status:** BizOS is currently a concept prototype. The public website demonstrates the product vision and design direction. Features such as WhatsApp integration, voice interfaces, accounting integrations, GST/DPDP monitoring, and autonomous AI agents are planned roadmap items, not currently implemented features.
+Instead of treating every application as an independent destination, BizOS introduces a connected business environment where information, workflows, and intelligent assistance can work together.
+
+The long-term vision is to make business operations more connected, understandable, and efficient.
 
 ## The Problem
 
-Small businesses frequently operate across disconnected tools:
+Businesses frequently encounter challenges such as:
 
-- Customer conversations happen on WhatsApp.
-- Financial information lives in accounting software.
-- Tasks and tracking are managed through spreadsheets.
-- Business documents are scattered across different locations.
-- Follow-ups and important commitments depend on someone's memory.
+- Fragmented information across multiple applications.
+- Repetitive administrative and operational tasks.
+- Difficulty maintaining consistent business records.
+- Limited visibility into ongoing business activities.
+- Disconnected customer, financial, and operational information.
+- Dependence on manual coordination between tools and people.
 
-The business owner effectively becomes the integration layer between all these systems.
+Existing software often solves individual problems without necessarily connecting the entire business.
 
-BizOS explores a different approach: a connected environment where business information, activities, and relationships share a common context.
+**BizOS explores how these disconnected parts could become one coordinated system.**
 
-## Our Vision
+## Our Approach
 
-BizOS aims to create a connected business environment that can:
+BizOS is built around the idea of a **Business Graph**.
 
-- **Understand business activity:** Connect conversations, transactions, customers, and commitments to relevant business records.
-- **Capture information:** Convert business documents and conversations into structured information.
-- **Answer business questions:** Make relevant business context accessible through natural-language interactions.
-- **Prioritize operations:** Surface deadlines, overdue items, pending tasks, and important activities.
-- **Coordinate workflows:** Help organize routine financial, administrative, and communication tasks.
-- **Maintain human control:** Keep sensitive decisions and important actions subject to human approval.
+A Business Graph represents the relationships between different parts of a business, including:
 
-## Core Concept: The Business Graph
+- Customers
+- Employees
+- Products
+- Services
+- Transactions
+- Inventory
+- Suppliers
+- Business activities
+- Documents
+- Operational workflows
 
-At the centre of the proposed architecture is the Business Graph.
+Rather than storing information as isolated records, the system aims to understand how different entities relate to one another.
 
-Instead of treating customers, invoices, vendors, documents, and tasks as isolated records, BizOS envisions connecting them through their relationships.
+This creates the foundation for connected workflows, business context, and future AI-assisted operations.
 
-For example:
+## Conceptual Architecture
 
-A customer can be connected to their invoices, payment history, conversations, pending commitments, and associated tasks.
+The proposed architecture consists of five major layers:
 
-This shared context provides the foundation for business intelligence and future AI-assisted workflows.
+    ┌──────────────────────────────────────────┐
+    │               INTERFACES                 │
+    │       Dashboard • Applications           │
+    ├──────────────────────────────────────────┤
+    │              BUSINESS GRAPH              │
+    │     Entities • Relationships • Context   │
+    ├──────────────────────────────────────────┤
+    │             BUSINESS MEMORY              │
+    │       Records • History • Knowledge      │
+    ├──────────────────────────────────────────┤
+    │               AI AGENTS                  │
+    │       Analysis • Assistance • Tasks      │
+    ├──────────────────────────────────────────┤
+    │         HUMAN APPROVAL GATES             │
+    │       Review • Authorization • Control   │
+    ├──────────────────────────────────────────┤
+    │          OUTCOMES & FEEDBACK             │
+    │       Results • Monitoring • Learning    │
+    └──────────────────────────────────────────┘
 
-## Architecture (Planned)
+### 1. Interfaces
 
-```text
-              INTERFACES
-       Web | WhatsApp | Voice
-                  |
-                  v
-             BUSINESS GRAPH
-    Customers | Vendors | Invoices
-       Tasks | Documents | Events
-                  |
-                  v
-            BUSINESS MEMORY
-       History and Context Retrieval
-                  |
-                  v
-              AI AGENTS
-     Finance | Collections | Compliance
-          Communication | Planning
-                  |
-                  v
-         HUMAN APPROVAL GATES
-                  |
-                  v
-        EXECUTION AND FEEDBACK
-                  |
-                  v
-         CONTINUOUS IMPROVEMENT
+The interface layer provides a unified environment for interacting with business information and operations.
+
+### 2. Business Graph
+
+The central conceptual layer connecting business entities, relationships, and activities.
+
+### 3. Business Memory
+
+A proposed foundation for maintaining business context, historical information, and relevant knowledge.
+
+### 4. AI Agents
+
+A future layer intended to support specialized AI agents capable of assisting with business workflows and analysis.
+
+### 5. Human Approval Gates
+
+A human-controlled layer designed to ensure that important business decisions and actions remain reviewable and authorized.
+
+### 6. Outcomes and Feedback
+
+A proposed feedback mechanism for evaluating results and improving workflows over time.
+
+---
+
+## Technology
+
+The project explores technologies across modern frontend development, visualization, and backend engineering.
+
+| Technology | Purpose |
+|---|---|
+| React | User interface |
+| TypeScript | Application development |
+| Three.js | Interactive visualization |
+| Rust | Systems-level development exploration |
+| Python | Backend and AI development exploration |
+| GitHub Pages | Public prototype hosting |
+
+The technology stack may evolve as the project develops.
+
+## Current Status
+
+BizOS is an early-stage concept prototype.
+
+The current project should not be interpreted as a fully functional business operating system.
+
+The following capabilities are part of the longer-term vision and are not necessarily implemented:
+
+- WhatsApp integration
+- Voice-based business interaction
+- Accounting integrations
+- GST-related monitoring
+- DPDP compliance monitoring
+- Autonomous AI agents
+- Fully connected business workflows
+- Persistent business memory and graph infrastructure
+
+These are planned areas of exploration, not claims about existing functionality.
+
+## Roadmap
+
+### Phase 1 — Prototype Foundation
+- Establish the BizOS identity and interface.
+- Explore the core business-centric experience.
+- Develop the initial prototype.
+
+### Phase 2 — Business Graph
+- Define business entities and relationships.
+- Explore structured business context.
+- Establish the foundation for connected information.
+
+### Phase 3 — Business Memory
+- Explore persistent business information.
+- Connect historical records with business context.
+- Develop information retrieval capabilities.
+
+### Phase 4 — AI Integration
+- Explore specialized AI agents.
+- Introduce AI-assisted business workflows.
+- Develop controlled human approval mechanisms.
+
+### Phase 5 — Connected Business Environment
+- Explore external service integrations.
+- Connect operational workflows.
+- Evaluate real-world business applications.
+
+The roadmap represents the project's direction and is subject to change.
+
+## Project Links
+
+- **GitHub Repository:** https://github.com/darahas476-ux/bizos
+- **Live Prototype:** https://darahas476-ux.github.io/bizos/
+
+## Getting Started
+
+Clone the repository:
+
+    git clone https://github.com/darahas476-ux/bizos.git
+
+Navigate to the project directory:
+
+    cd bizos
+
+Install dependencies:
+
+    npm install
+
+Start the development server:
+
+    npm run dev
+
+Note: The commands above assume the repository contains the corresponding npm scripts. Refer to `package.json` for the currently supported commands.
+
+## Team
+
+BizOS is being developed collaboratively by:
+
+- **Darahas Thandra**
+- **T. Vishwagnaya**
+- **Ashraf**
+- **Abhijit** — [GitHub](https://github.com/KAbhijith008-byte)
+
+## License
+
+BizOS is proprietary software.
+
+All rights reserved. Public availability of this repository does not grant permission to copy, modify, redistribute, sublicense, or commercially exploit the software.
+
+Refer to the [`LICENSE`](LICENSE) file for the applicable terms.
+
+## Feedback
+
+We welcome constructive feedback, technical discussions, and suggestions that can help shape the direction of BizOS.
+
+For project-related discussions, use the GitHub repository.
+
+---
+
+<p align="center">
+  <strong>BizOS — Rethinking How Businesses Operate.</strong>
+</p>
